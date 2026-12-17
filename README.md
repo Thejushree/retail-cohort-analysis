@@ -1,4 +1,4 @@
-# CUSTOMER COHORT RETENTION ANALYSIS
+# 📊 CUSTOMER COHORT RETENTION ANALYSIS
 
 Power BI dashboard analyzing customer retention for 4,300+ customers using cohort analysis. Cleaned 400K+ transaction records in MySQL, then built a retention heatmap in Power BI to track how many customers return each month after their first purchase.
 
