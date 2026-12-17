@@ -15,4 +15,5 @@ Power BI dashboard analyzing customer retention for 4,300+ customers using cohor
 Transaction data from a UK-based online retailer, covering customers across multiple countries (Jan 2010 – Dec 2011)
 
 ## File
+
 Retail_analysis.pbix — open in Power BI Desktop to explore the full interactive dashboard
